@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday Bhargvi 🎂 | Wishes From Arun & Anju</title>
+  <meta name="description" content="Happy Birthday Bhargvi! A little surprise with lots of love from Arun & Anju." />
+  <meta name="theme-color" content="#1a0b2e" />
+
+  <!-- Link preview (WhatsApp / Instagram / Telegram) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Happy Birthday Bhargvi 🎂✨" />
+  <meta property="og:description" content="Ek chhota sa surprise tere liye 🎁 — Wishes From Arun & Anju" />
+  <meta property="og:url" content="https://kiroai62-create.github.io/birthday/" />
+  <meta property="og:image" content="https://kiroai62-create.github.io/birthday/assets/bhargvi.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎂</text></svg>" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Outfit:wght@300;400;600;800;900&family=Kalam:wght@400;700&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Outfit', 'sans-serif'],
+            script: ['"Great Vibes"', 'cursive'],
+            hand: ['Kalam', 'cursive'],
+          },
+          keyframes: {
+            float: { '0%,100%': { transform: 'translateY(0)' }, '50%': { transform: 'translateY(-18px)' } },
+            spinslow: { to: { transform: 'rotate(360deg)' } },
+            shimmer: { '0%': { backgroundPosition: '0% 50%' }, '100%': { backgroundPosition: '200% 50%' } },
+            rise: { '0%': { transform: 'translateY(0) rotate(0)', opacity: 0 }, '10%': { opacity: 1 }, '100%': { transform: 'translateY(-120vh) rotate(25deg)', opacity: 0.9 } },
+            flicker: { '0%,100%': { transform: 'scaleY(1) translateX(-50%)' }, '50%': { transform: 'scaleY(1.15) translateX(-50%) skewX(3deg)' } },
+            pop: { '0%': { transform: 'scale(.6)', opacity: 0 }, '70%': { transform: 'scale(1.08)' }, '100%': { transform: 'scale(1)', opacity: 1 } },
+            wiggle: { '0%,100%': { transform: 'rotate(-6deg)' }, '50%': { transform: 'rotate(6deg)' } },
+          },
+          animation: {
+            float: 'float 5s ease-in-out infinite',
+            spinslow: 'spinslow 8s linear infinite',
+            shimmer: 'shimmer 4s linear infinite',
+            flicker: 'flicker .25s ease-in-out infinite',
+            pop: 'pop .7s cubic-bezier(.2,.9,.3,1.3) both',
+            wiggle: 'wiggle 1.2s ease-in-out infinite',
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    body { background: #12071f; }
+    .text-gradient {
+      background: linear-gradient(90deg, #ff7eb3, #ffd166, #7afcff, #c084fc, #ff7eb3);
+      background-size: 200% auto;
+      -webkit-background-clip: text; background-clip: text; color: transparent;
+      animation: shimmer 4s linear infinite;
+    }
+    @keyframes shimmer { to { background-position: 200% center; } }
+    .glass { background: rgba(255,255,255,.06); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border: 1px solid rgba(255,255,255,.12); }
+    .ring-conic { background: conic-gradient(from 0deg, #ff7eb3, #ffd166, #7afcff, #c084fc, #ff7eb3); }
+    .reveal { opacity: 0; transform: translateY(40px); transition: all .9s cubic-bezier(.2,.8,.2,1); }
+    .reveal.show { opacity: 1; transform: none; }
+    .balloon { position: fixed; bottom: -150px; animation: rise linear infinite; pointer-events: none; z-index: 1; }
+    .balloon::after { content: ''; position: absolute; left: 50%; top: 100%; width: 1px; height: 60px; background: rgba(255,255,255,.35); }
+    @keyframes rise { 0% { transform: translateY(0) rotate(-4deg); opacity: 0 } 10% { opacity: .85 } 100% { transform: translateY(-125vh) rotate(8deg); opacity: .85 } }
+    .flame { position: absolute; left: 50%; top: -26px; width: 14px; height: 24px; border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
+      background: radial-gradient(circle at 50% 70%, #fff 0 20%, #ffd166 35%, #ff7a18 70%, transparent 72%);
+      box-shadow: 0 0 18px 6px rgba(255,180,60,.55); transform-origin: bottom center; animation: flicker .25s ease-in-out infinite; transition: opacity .3s, transform .3s; }
+    .candle.out .flame { opacity: 0; transform: translateX(-50%) scale(0); }
+    .candle.out .smoke { opacity: 1; animation: smoke 1.6s ease-out forwards; }
+    .smoke { position: absolute; left: 50%; top: -20px; width: 8px; height: 8px; border-radius: 50%; background: rgba(220,220,220,.6); opacity: 0; transform: translateX(-50%); filter: blur(2px); }
+    @keyframes smoke { to { transform: translate(-50%, -60px) scale(3); opacity: 0; } }
+    .tilt { transition: transform .4s cubic-bezier(.2,.8,.2,1), box-shadow .4s; }
+    .tilt:hover { transform: translateY(-8px) rotate(-1deg); box-shadow: 0 25px 50px -12px rgba(236,72,153,.35); }
+    #intro.hide { opacity: 0; visibility: hidden; transform: scale(1.1); }
+    ::selection { background: #ec4899; color: white; }
+    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } .reveal { opacity: 1; transform: none; } }
+  </style>
+</head>
+
+<body class="font-sans text-white antialiased overflow-x-hidden">
+
+  <!-- Background: aurora blobs -->
+  <div aria-hidden="true" class="fixed inset-0 -z-10 overflow-hidden">
+    <div class="absolute -top-40 -left-40 w-[36rem] h-[36rem] rounded-full bg-fuchsia-600/30 blur-[120px] animate-float"></div>
+    <div class="absolute top-1/3 -right-40 w-[32rem] h-[32rem] rounded-full bg-indigo-600/30 blur-[120px] animate-float" style="animation-delay:-2s"></div>
+    <div class="absolute bottom-0 left-1/4 w-[30rem] h-[30rem] rounded-full bg-amber-500/20 blur-[120px] animate-float" style="animation-delay:-4s"></div>
+  </div>
+  <canvas id="stars" aria-hidden="true" class="fixed inset-0 -z-10 w-full h-full"></canvas>
+  <canvas id="confetti" aria-hidden="true" class="fixed inset-0 z-50 w-full h-full pointer-events-none"></canvas>
+  <div id="balloons" aria-hidden="true"></div>
+
+  <!-- ========== INTRO / GIFT SCREEN ========== -->
+  <div id="intro" class="fixed inset-0 z-[60] flex flex-col items-center justify-center bg-[#12071f] transition-all duration-1000 px-6 text-center">
+    <div class="text-8xl md:text-9xl animate-bounce select-none">🎁</div>
+    <p class="mt-8 text-sm uppercase tracking-[0.4em] text-pink-300/80">Psst... Bhargvi</p>
+    <h1 class="mt-3 text-3xl md:text-5xl font-extrabold">Ek surprise hai tere liye <span class="inline-block animate-wiggle">🤫</span></h1>
+    <p class="mt-3 text-white/60 font-hand text-lg">sound on kar le, mazaa aayega 🔊</p>
+    <button id="openGift"
+      class="mt-10 group relative inline-flex items-center gap-3 rounded-full px-10 py-4 text-lg font-bold bg-gradient-to-r from-pink-500 via-fuchsia-500 to-indigo-500 shadow-[0_0_40px_rgba(236,72,153,.6)] hover:scale-105 active:scale-95 transition">
+      <span>Open Karo</span><span class="group-hover:rotate-12 transition">✨</span>
+      <span class="absolute inset-0 rounded-full ring-2 ring-pink-400/60 animate-ping"></span>
+    </button>
+  </div>
+
+  <!-- Music toggle -->
+  <button id="musicBtn" aria-label="Toggle music"
+    class="fixed bottom-5 right-5 z-40 w-14 h-14 rounded-full glass flex items-center justify-center text-2xl hover:scale-110 transition shadow-lg">
+    <span id="musicIcon">🎵</span>
+  </button>
+
+  <main class="relative z-10">
+
+    <!-- ========== HERO ========== -->
+    <section class="min-h-screen flex items-center justify-center px-6 pt-16 pb-24">
+      <div class="max-w-6xl w-full grid md:grid-cols-2 gap-14 items-center">
+
+        <!-- Photo -->
+        <div class="relative mx-auto order-1 md:order-2 reveal">
+          <div class="absolute -inset-6 rounded-[2.5rem] ring-conic blur-2xl opacity-60 animate-spinslow"></div>
+          <div class="relative p-[5px] rounded-[2.2rem] ring-conic shadow-2xl">
+            <div class="relative rounded-[2rem] overflow-hidden bg-[#1a0b2e] w-72 h-96 sm:w-80 sm:h-[28rem] md:w-[22rem] md:h-[30rem]">
+              <img id="photo" src="assets/bhargvi.jpg" alt="Bhargvi"
+                   class="w-full h-full object-cover object-[50%_45%] scale-105 hover:scale-110 transition duration-[1.5s]"
+                   onerror="this.style.display='none';document.getElementById('photoFallback').classList.remove('hidden')" />
+              <div id="photoFallback" class="hidden absolute inset-0 flex items-center justify-center bg-gradient-to-br from-pink-500 to-indigo-600">
+                <span class="font-script text-9xl">B</span>
+              </div>
+              <div class="absolute inset-x-0 bottom-0 h-1/3 bg-gradient-to-t from-black/70 to-transparent"></div>
+              <div class="absolute bottom-4 left-0 right-0 text-center font-script text-4xl drop-shadow-lg">Birthday Girl</div>
+            </div>
+          </div>
+          <!-- Stickers -->
+          <div class="absolute -top-6 -left-6 text-5xl animate-float select-none">🎈</div>
+          <div class="absolute -bottom-5 -right-4 text-5xl animate-float select-none" style="animation-delay:-1.5s">🎂</div>
+          <div class="absolute top-1/3 -right-8 text-4xl animate-wiggle select-none">👑</div>
+          <div class="absolute -bottom-4 -left-6 glass rounded-2xl px-4 py-2 text-sm font-semibold rotate-[-6deg]">🩺 Doctor Sahiba</div>
+        </div>
+
+        <!-- Text -->
+        <div class="text-center md:text-left order-2 md:order-1 reveal">
+          <span class="inline-flex items-center gap-2 glass rounded-full px-4 py-1.5 text-xs uppercase tracking-[0.3em] text-pink-200">
+            <span class="w-2 h-2 rounded-full bg-pink-400 animate-ping"></span> Today is your day
+          </span>
+          <p class="mt-6 font-script text-5xl md:text-6xl text-pink-200">Happy Birthday</p>
+          <h1 class="mt-2 text-7xl sm:text-8xl md:text-9xl font-black tracking-tight leading-none text-gradient drop-shadow-[0_0_30px_rgba(236,72,153,.35)]">Bhargvi</h1>
+          <p class="mt-6 text-lg md:text-xl text-white/80 min-h-[3.5rem]"><span id="typed"></span><span class="animate-pulse">|</span></p>
+          <div class="mt-10 flex flex-wrap gap-4 justify-center md:justify-start">
+            <a href="#cake" class="rounded-full px-8 py-3.5 font-bold bg-gradient-to-r from-pink-500 to-fuchsia-600 hover:shadow-[0_0_30px_rgba(236,72,153,.7)] hover:-translate-y-0.5 transition">🎂 Cake Kaato</a>
+            <a href="#letter" class="rounded-full px-8 py-3.5 font-bold glass hover:bg-white/15 transition">💌 Read Letter</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== STATS / FUN ========== -->
+    <section class="px-6 pb-24">
+      <div class="max-w-5xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-4">
+        <div class="glass rounded-3xl p-6 text-center reveal tilt"><div class="text-4xl">😂</div><div class="mt-2 text-3xl font-black text-gradient">∞</div><div class="text-white/60 text-sm">Jokes cracked</div></div>
+        <div class="glass rounded-3xl p-6 text-center reveal tilt"><div class="text-4xl">🩺</div><div class="mt-2 text-3xl font-black text-gradient">100%</div><div class="text-white/60 text-sm">Future Doctor vibes</div></div>
+        <div class="glass rounded-3xl p-6 text-center reveal tilt"><div class="text-4xl">☕</div><div class="mt-2 text-3xl font-black text-gradient">365</div><div class="text-white/60 text-sm">Days of gossip</div></div>
+        <div class="glass rounded-3xl p-6 text-center reveal tilt"><div class="text-4xl">💖</div><div class="mt-2 text-3xl font-black text-gradient">1</div><div class="text-white/60 text-sm">Best friend ever</div></div>
+      </div>
+    </section>
+
+    <!-- ========== CAKE ========== -->
+    <section id="cake" class="px-6 py-24">
+      <div class="max-w-3xl mx-auto text-center reveal">
+        <p class="text-sm uppercase tracking-[0.4em] text-pink-300/80">Make a wish</p>
+        <h2 class="mt-3 text-4xl md:text-6xl font-black">Chal, <span class="text-gradient">candle bujha</span> 🕯️</h2>
+        <p class="mt-4 text-white/60 font-hand text-xl">Aankh band kar, wish maang, aur har candle pe tap kar 😌</p>
+
+        <div class="relative mt-20 mx-auto w-72 sm:w-80 select-none">
+          <!-- candles -->
+          <div id="candles" class="absolute -top-14 left-0 right-0 flex justify-center gap-6 z-10"></div>
+          <!-- cake layers -->
+          <div class="relative h-14 mx-6 rounded-t-3xl bg-gradient-to-b from-pink-200 to-pink-300 shadow-inner">
+            <div class="absolute -bottom-3 inset-x-0 flex justify-around">
+              <span class="w-6 h-6 rounded-full bg-pink-200"></span><span class="w-6 h-6 rounded-full bg-pink-200"></span><span class="w-6 h-6 rounded-full bg-pink-200"></span><span class="w-6 h-6 rounded-full bg-pink-200"></span><span class="w-6 h-6 rounded-full bg-pink-200"></span>
+            </div>
+          </div>
+          <div class="relative h-20 mx-2 bg-gradient-to-b from-fuchsia-500 to-fuchsia-700 flex items-center justify-center">
+            <span class="font-script text-3xl text-pink-100">Bhargvi</span>
+          </div>
+          <div class="relative h-24 bg-gradient-to-b from-indigo-500 to-indigo-800 rounded-b-xl flex items-center justify-center gap-3 text-2xl">
+            🍓 🍫 🍒 🍫 🍓
+          </div>
+          <div class="h-4 -mx-6 rounded-full bg-white/20 blur-[1px]"></div>
+        </div>
+
+        <p id="cakeMsg" class="mt-12 text-2xl md:text-3xl font-bold min-h-[2.5rem]"></p>
+        <button id="relight" class="hidden mt-4 text-sm text-white/60 underline underline-offset-4 hover:text-white">Phir se jalao 🔥</button>
+      </div>
+    </section>
+
+    <!-- ========== WHY YOU'RE AWESOME ========== -->
+    <section class="px-6 py-24">
+      <div class="max-w-6xl mx-auto">
+        <div class="text-center reveal">
+          <p class="text-sm uppercase tracking-[0.4em] text-pink-300/80">Official List</p>
+          <h2 class="mt-3 text-4xl md:text-6xl font-black">Tu <span class="text-gradient">kyun special</span> hai ✨</h2>
+        </div>
+        <div class="mt-16 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div class="glass rounded-3xl p-8 reveal tilt"><div class="text-5xl">🩺</div><h3 class="mt-5 text-xl font-bold">Doctor Sahiba</h3><p class="mt-2 text-white/70">White coat mein full boss lady vibes. Patients lucky hain, aur hum usse bhi zyada.</p></div>
+          <div class="glass rounded-3xl p-8 reveal tilt"><div class="text-5xl">😂</div><h3 class="mt-5 text-xl font-bold">Comedy Queen</h3><p class="mt-2 text-white/70">Tere saath bore hona impossible hai. Pet dard ka ilaaj bhi tu, aur kaaran bhi tu.</p></div>
+          <div class="glass rounded-3xl p-8 reveal tilt"><div class="text-5xl">🤝</div><h3 class="mt-5 text-xl font-bold">Hamesha Saath</h3><p class="mt-2 text-white/70">Raat ke 2 baje ka call ho ya exam ka tension, tu hamesha ready rehti hai.</p></div>
+          <div class="glass rounded-3xl p-8 reveal tilt"><div class="text-5xl">😊</div><h3 class="mt-5 text-xl font-bold">Woh Smile</h3><p class="mt-2 text-white/70">Ek smile aur pura mood set. Seriously, kaunsi dawai hai yeh? 😄</p></div>
+          <div class="glass rounded-3xl p-8 reveal tilt"><div class="text-5xl">🔥</div><h3 class="mt-5 text-xl font-bold">Hardworking AF</h3><p class="mt-2 text-white/70">Padhai, duty, dosti, sab kuch full dedication se. Respect hai boss.</p></div>
+          <div class="glass rounded-3xl p-8 reveal tilt"><div class="text-5xl">💎</div><h3 class="mt-5 text-xl font-bold">One of a Kind</h3><p class="mt-2 text-white/70">Duniya mein dost bahut hain, par Bhargvi jaisi sirf ek. Limited edition.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== LETTER ========== -->
+    <section id="letter" class="px-6 py-24">
+      <div class="max-w-3xl mx-auto reveal">
+        <div class="relative rounded-[2rem] p-[2px] bg-gradient-to-br from-pink-400 via-fuchsia-500 to-indigo-500 shadow-[0_0_60px_rgba(192,132,252,.3)]">
+          <div class="rounded-[calc(2rem-2px)] bg-[#1b0d2f]/95 p-8 sm:p-12 md:p-14">
+            <div class="flex items-center justify-between">
+              <span class="text-4xl">💌</span>
+              <span class="text-xs uppercase tracking-[0.3em] text-white/40" id="today"></span>
+            </div>
+            <p class="mt-8 font-script text-4xl md:text-5xl text-pink-200">Dear Bhargvi,</p>
+            <div class="mt-6 space-y-5 font-hand text-lg md:text-xl leading-relaxed text-white/85">
+              <p>Happy wala Birthday yaar! 🥳 Aaj ka din sirf tera hai, toh full enjoy karna, koi tension nahi, koi duty ka stress nahi (thoda sa chalega 😜).</p>
+              <p>Tu woh dost hai jiske saath hasna bhi aata hai, ladna bhi, aur phir 5 minute mein sab bhool ke gossip karna bhi. Tere jaisi dost milna sach mein lucky hona hai.</p>
+              <p>Bhagwan kare tera har sapna poora ho. Tu ek amazing doctor bane, khoob naam kamaye, aur hamesha aise hi muskurati rahe. Aur haan, party pending hai, bhoolna mat! 🍕🎉</p>
+              <p>Love you loads, pagal. Stay awesome, stay you. 💖</p>
+            </div>
+            <div class="mt-10 text-right">
+              <p class="text-white/50 text-sm">Tere apne,</p>
+              <p class="font-script text-4xl text-gradient">Arun &amp; Anju</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== WISHES ========== -->
+    <section class="px-6 py-24">
+      <div class="max-w-5xl mx-auto text-center">
+        <h2 class="text-4xl md:text-6xl font-black reveal">Is saal tere liye <span class="text-gradient">wishes</span> 🌟</h2>
+        <div class="mt-14 flex flex-wrap justify-center gap-4">
+          <span class="reveal glass rounded-full px-6 py-3 text-lg hover:bg-pink-500/30 transition">❤️ Dher saara pyaar</span>
+          <span class="reveal glass rounded-full px-6 py-3 text-lg hover:bg-pink-500/30 transition">🩺 Top doctor banna</span>
+          <span class="reveal glass rounded-full px-6 py-3 text-lg hover:bg-pink-500/30 transition">😄 Non-stop smiles</span>
+          <span class="reveal glass rounded-full px-6 py-3 text-lg hover:bg-pink-500/30 transition">✈️ Khoob ghoomna</span>
+          <span class="reveal glass rounded-full px-6 py-3 text-lg hover:bg-pink-500/30 transition">💪 Achhi health</span>
+          <span class="reveal glass rounded-full px-6 py-3 text-lg hover:bg-pink-500/30 transition">💰 Paisa hi paisa</span>
+          <span class="reveal glass rounded-full px-6 py-3 text-lg hover:bg-pink-500/30 transition">😴 Thodi neend bhi</span>
+          <span class="reveal glass rounded-full px-6 py-3 text-lg hover:bg-pink-500/30 transition">🍫 Unlimited chocolates</span>
+        </div>
+        <button id="burst" class="reveal mt-16 rounded-full px-10 py-4 text-lg font-bold bg-gradient-to-r from-amber-400 via-pink-500 to-fuchsia-600 hover:scale-105 active:scale-95 transition shadow-[0_0_40px_rgba(251,191,36,.4)]">
+          🎉 Celebration Shuru Karo
+        </button>
+      </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="relative px-6 pt-20 pb-16 text-center">
+      <div class="max-w-4xl mx-auto">
+        <div class="h-px bg-gradient-to-r from-transparent via-pink-400/60 to-transparent"></div>
+        <p class="mt-12 text-sm uppercase tracking-[0.5em] text-white/40">With all our love</p>
+        <p class="mt-4 font-script text-5xl sm:text-6xl md:text-7xl text-gradient leading-tight">Wishes From Arun &amp; Anju</p>
+        <p class="mt-6 text-3xl">💖 🎂 🎈</p>
+        <p class="mt-8 text-xs text-white/30">Made with love for Bhargvi</p>
+      </div>
+    </footer>
+  </main>
+
+  <script>
+  (() => {
+    const $ = (s) => document.querySelector(s);
+    const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    /* ---------- Date ---------- */
+    $('#today').textContent = new Date().toLocaleDateString('en-IN', { day: 'numeric', month: 'long', year: 'numeric' });
+
+    /* ---------- Starfield ---------- */
+    const sc = $('#stars'), sx = sc.getContext('2d');
+    let stars = [];
+    const sizeStars = () => {
+      sc.width = innerWidth * devicePixelRatio; sc.height = innerHeight * devicePixelRatio;
+      stars = Array.from({ length: Math.min(160, innerWidth / 6) }, () => ({
+        x: Math.random() * sc.width, y: Math.random() * sc.height,
+        r: Math.random() * 1.4 * devicePixelRatio + .3, p: Math.random() * Math.PI * 2,
+      }));
+    };
+    const drawStars = (t) => {
+      sx.clearRect(0, 0, sc.width, sc.height);
+      for (const s of stars) {
+        sx.globalAlpha = .35 + .65 * Math.abs(Math.sin(t / 1200 + s.p));
+        sx.fillStyle = '#fff'; sx.beginPath(); sx.arc(s.x, s.y, s.r, 0, 7); sx.fill();
+      }
+      if (!reduceMotion) requestAnimationFrame(drawStars);
+    };
+    sizeStars(); requestAnimationFrame(drawStars);
+    addEventListener('resize', sizeStars);
+
+    /* ---------- Confetti ---------- */
+    const cc = $('#confetti'), cx = cc.getContext('2d');
+    let pieces = [], running = false;
+    const colors = ['#ff7eb3', '#ffd166', '#7afcff', '#c084fc', '#ffffff', '#f472b6', '#34d399'];
+    const sizeConf = () => { cc.width = innerWidth; cc.height = innerHeight; };
+    sizeConf(); addEventListener('resize', sizeConf);
+    function confetti(n = 220, originX = innerWidth / 2, originY = innerHeight * 0.4) {
+      if (reduceMotion) return;
+      for (let i = 0; i < n; i++) {
+        const a = Math.random() * Math.PI * 2, v = 6 + Math.random() * 10;
+        pieces.push({ x: originX, y: originY, vx: Math.cos(a) * v, vy: Math.sin(a) * v - 6,
+          w: 6 + Math.random() * 8, h: 4 + Math.random() * 6, r: Math.random() * 6, vr: (Math.random() - .5) * .4,
+          c: colors[(Math.random() * colors.length) | 0], life: 0 });
+      }
+      if (!running) { running = true; requestAnimationFrame(tick); }
+    }
+    function tick() {
+      cx.clearRect(0, 0, cc.width, cc.height);
+      pieces = pieces.filter(p => p.y < cc.height + 40 && p.life < 400);
+      for (const p of pieces) {
+        p.vy += .22; p.vx *= .985; p.x += p.vx; p.y += p.vy; p.r += p.vr; p.life++;
+        cx.save(); cx.translate(p.x, p.y); cx.rotate(p.r); cx.fillStyle = p.c;
+        cx.fillRect(-p.w / 2, -p.h / 2, p.w, p.h * Math.abs(Math.cos(p.life / 8))); cx.restore();
+      }
+      if (pieces.length) requestAnimationFrame(tick); else { running = false; cx.clearRect(0, 0, cc.width, cc.height); }
+    }
+    const sideCannons = () => { confetti(140, 0, innerHeight * .8); confetti(140, innerWidth, innerHeight * .8); };
+
+    /* ---------- Balloons ---------- */
+    const balloonWrap = $('#balloons');
+    const bColors = ['#f472b6', '#c084fc', '#60a5fa', '#fbbf24', '#34d399', '#fb7185'];
+    function spawnBalloons() {
+      if (reduceMotion) return;
+      for (let i = 0; i < 14; i++) {
+        const b = document.createElement('div'), size = 40 + Math.random() * 40, c = bColors[i % bColors.length];
+        b.className = 'balloon';
+        Object.assign(b.style, {
+          left: Math.random() * 100 + 'vw', width: size + 'px', height: size * 1.2 + 'px',
+          borderRadius: '50% 50% 48% 52% / 60% 60% 40% 40%',
+          background: `radial-gradient(circle at 30% 30%, rgba(255,255,255,.7), ${c} 35%, ${c})`,
+          animationDuration: 12 + Math.random() * 14 + 's', animationDelay: -Math.random() * 20 + 's', opacity: .85,
+        });
+        balloonWrap.appendChild(b);
+      }
+    }
+
+    /* ---------- Typing ---------- */
+    const lines = [
+      'Duniya ki sabse pyaari dost ko janamdin mubarak! 🎉',
+      'Aaj ka din sirf tera, full party mode ON 🥳',
+      'Future ki best doctor ko ek bada sa hug 🤗',
+      'Stay crazy, stay awesome, stay Bhargvi 💖',
+    ];
+    let li = 0, ci = 0, del = false;
+    function type() {
+      const el = $('#typed'), cur = lines[li];
+      el.textContent = cur.slice(0, ci);
+      if (!del && ci < cur.length) ci++;
+      else if (!del) { del = true; return setTimeout(type, 1800); }
+      else if (ci > 0) ci--;
+      else { del = false; li = (li + 1) % lines.length; }
+      setTimeout(type, del ? 25 : 55);
+    }
+
+    /* ---------- Scroll reveal ---------- */
+    const io = new IntersectionObserver((es) => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('show'); io.unobserve(e.target); } }), { threshold: .15 });
+    document.querySelectorAll('.reveal').forEach((el, i) => { el.style.transitionDelay = (i % 6) * 80 + 'ms'; io.observe(el); });
+
+    /* ---------- Music: Happy Birthday via Web Audio ---------- */
+    let actx, playing = false, loopTimer;
+    const N = { G4: 392, A4: 440, B4: 493.88, C5: 523.25, D5: 587.33, E5: 659.25, F5: 698.46, G5: 783.99 };
+    const song = [
+      ['G4', .75], ['G4', .25], ['A4', 1], ['G4', 1], ['C5', 1], ['B4', 2],
+      ['G4', .75], ['G4', .25], ['A4', 1], ['G4', 1], ['D5', 1], ['C5', 2],
+      ['G4', .75], ['G4', .25], ['G5', 1], ['E5', 1], ['C5', 1], ['B4', 1], ['A4', 2],
+      ['F5', .75], ['F5', .25], ['E5', 1], ['C5', 1], ['D5', 1], ['C5', 3],
+    ];
+    function playSong() {
+      actx = actx || new (window.AudioContext || window.webkitAudioContext)();
+      if (actx.state === 'suspended') actx.resume();
+      const beat = .42; let t = actx.currentTime + .1;
+      const master = actx.createGain(); master.gain.value = .18; master.connect(actx.destination);
+      for (const [n, d] of song) {
+        const f = N[n], dur = d * beat;
+        [1, 2].forEach((h, k) => {
+          const o = actx.createOscillator(), g = actx.createGain();
+          o.type = k ? 'sine' : 'triangle'; o.frequency.value = f * h;
+          g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(k ? .25 : 1, t + .02);
+          g.gain.exponentialRampToValueAtTime(.001, t + dur * .95);
+          o.connect(g).connect(master); o.start(t); o.stop(t + dur);
+        });
+        t += dur;
+      }
+      const total = (t - actx.currentTime + 1.2) * 1000;
+      loopTimer = setTimeout(() => playing && playSong(), total);
+    }
+    function setMusic(on) {
+      playing = on; $('#musicIcon').textContent = on ? '🔊' : '🔇';
+      clearTimeout(loopTimer);
+      if (on) playSong(); else if (actx) actx.suspend();
+    }
+    $('#musicBtn').addEventListener('click', () => {
+      if (!playing && actx && actx.state === 'suspended') actx.resume();
+      setMusic(!playing);
+    });
+
+    /* ---------- Intro ---------- */
+    $('#openGift').addEventListener('click', () => {
+      $('#intro').classList.add('hide');
+      document.body.style.overflow = '';
+      setMusic(true);
+      spawnBalloons();
+      setTimeout(() => { confetti(260); sideCannons(); }, 300);
+      setTimeout(type, 900);
+    });
+    document.body.style.overflow = 'hidden';
+
+    /* ---------- Cake & candles ---------- */
+    const candleWrap = $('#candles'), candleColors = ['#f472b6', '#fbbf24', '#60a5fa', '#34d399', '#c084fc'];
+    const cakeMsg = $('#cakeMsg');
+    function buildCandles() {
+      candleWrap.innerHTML = '';
+      cakeMsg.textContent = ''; $('#relight').classList.add('hidden');
+      candleColors.forEach((c) => {
+        const el = document.createElement('button');
+        el.className = 'candle relative w-3.5 h-14 rounded-sm cursor-pointer focus:outline-none';
+        el.setAttribute('aria-label', 'Blow candle');
+        el.style.background = `repeating-linear-gradient(45deg, ${c} 0 6px, #fff 6px 10px)`;
+        el.innerHTML = '<span class="flame"></span><span class="smoke"></span>';
+        el.addEventListener('click', () => {
+          if (el.classList.contains('out')) return;
+          el.classList.add('out');
+          const left = candleWrap.querySelectorAll('.candle:not(.out)').length;
+          cakeMsg.textContent = left ? `Bas ${left} aur... 💨` : '';
+          if (!left) {
+            cakeMsg.innerHTML = '<span class="text-gradient">Wish poori hogi! Happy Birthday Bhargvi 🎉</span>';
+            cakeMsg.classList.add('animate-pop');
+            confetti(300); sideCannons();
+            $('#relight').classList.remove('hidden');
+          }
+        });
+        candleWrap.appendChild(el);
+      });
+    }
+    buildCandles();
+    $('#relight').addEventListener('click', buildCandles);
+
+    /* ---------- Buttons ---------- */
+    $('#burst').addEventListener('click', (e) => { const r = e.currentTarget.getBoundingClientRect(); confetti(320, r.left + r.width / 2, r.top); sideCannons(); });
+    $('#photo').addEventListener('click', (e) => confetti(120, e.clientX, e.clientY));
+  })();
+  </script>
+</body>
+</html>
